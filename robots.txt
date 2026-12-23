@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://coamusic.shop/sitemap.xml
